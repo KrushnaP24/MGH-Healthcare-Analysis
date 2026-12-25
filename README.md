@@ -32,18 +32,13 @@ Provides an overall overview of hospital performance, including key metrics and 
 ### 2. Business Overview Dashboard
 Provides insights into hospital financial performance, claim costs, payer coverage, and procedure analysis.
 
-🔗 [View Business Overview Dashboard](PASTE_BUSINESS_OVERVIEW_LINK_HERE)
+![Healthcare Business Overview Dashboard](./MGH%20Healthcare%20Analysis/Dashbords/Healthcare%20Business%20Overview%20dashbord.PNG)
 
 ### 3. Patient & Encounter Analysis Dashboard
 Focuses on patient behavior, encounter trends, readmissions, patient recency, and healthcare utilization.
 
-🔗 [View Patient & Encounter Analysis Dashboard](PASTE_PATIENT_ENCOUNTER_LINK_HERE)
+![Patient & Encounter Analysis Dashboard](<MGH Healthcare Analysis/Dashbords/Patient & Encounter Analysis dashbord.PNG>)
 
-### 1. Main Dashboard
-Provides a high-level overview of hospital performance through key performance indicators (KPIs) and important healthcare metrics.
-
-### 2. Business Overview Dashboard
-Focuses on the financial performance and business operations of the hospital.
 
 **Key Analysis:**
 - Total Claim Cost
