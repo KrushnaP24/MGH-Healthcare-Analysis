@@ -21,7 +21,7 @@ The main objective is to help hospital management understand financial performan
 ## 📊 Power BI Dashboards
 
 Explore the interactive dashboards developed using Microsoft Power BI.
-![Main Dashboard](./Dashbords/main-dashboard.png)
+
 
 ### 1. Main Dashboard
 Provides an overall overview of hospital performance, including key metrics and important KPIs.
