@@ -28,6 +28,7 @@ Provides an overall overview of hospital performance, including key metrics and 
 
 ![Main Dashboard](./Dashbords/mainpage.PNG)
 
+
 ### 2. Business Overview Dashboard
 Provides insights into hospital financial performance, claim costs, payer coverage, and procedure analysis.
 
