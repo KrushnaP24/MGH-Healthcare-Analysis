@@ -26,7 +26,7 @@ Explore the interactive dashboards developed using Microsoft Power BI.
 ### 1. Main Dashboard
 Provides an overall overview of hospital performance, including key metrics and important KPIs.
 
-![Main Dashboard](./MGH-Healthcare-Analysis/Dashbords/mainpage.PNG)
+![Main Dashboard](./Dashbords/mainpage.PNG)
 
 ### 2. Business Overview Dashboard
 Provides insights into hospital financial performance, claim costs, payer coverage, and procedure analysis.
