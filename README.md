@@ -20,7 +20,22 @@ The main objective is to help hospital management understand financial performan
 
 ## 📊 Power BI Dashboards
 
-The project consists of **three interactive dashboard pages**:
+Explore the interactive dashboards developed using Microsoft Power BI.
+
+### 1. Main Dashboard
+Provides an overall overview of hospital performance, including key metrics and important KPIs.
+
+🔗 [View Main Dashboard]()
+
+### 2. Business Overview Dashboard
+Provides insights into hospital financial performance, claim costs, payer coverage, and procedure analysis.
+
+🔗 [View Business Overview Dashboard](PASTE_BUSINESS_OVERVIEW_LINK_HERE)
+
+### 3. Patient & Encounter Analysis Dashboard
+Focuses on patient behavior, encounter trends, readmissions, patient recency, and healthcare utilization.
+
+🔗 [View Patient & Encounter Analysis Dashboard](PASTE_PATIENT_ENCOUNTER_LINK_HERE)
 
 ### 1. Main Dashboard
 Provides a high-level overview of hospital performance through key performance indicators (KPIs) and important healthcare metrics.
